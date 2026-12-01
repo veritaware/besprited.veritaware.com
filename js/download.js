@@ -1,5 +1,5 @@
-const RELEASE_TAG = 'v1.26.09';
-const VERSION = '1.26.09';
+const RELEASE_TAG = 'v1.26.12';
+const VERSION = '1.26.12';
 const RELEASE_BASE = `https://github.com/veritaware/Besprited/releases/download/${RELEASE_TAG}/`;
 
 // Each format: label shown in the format picker, the asset filename, and the
@@ -47,9 +47,15 @@ const PACKAGES = {
         formats: [
             {
                 id: 'appimage',
-                label: 'AppImage (any distro)',
-                file: `Besprited-${RELEASE_TAG}-anylinux-x86_64.AppImage`,
-                sig: null,
+                label: 'AppImage x86_64 (any distro)',
+                file: `besprited-${RELEASE_TAG}-anylinux-x86_64.AppImage`,
+                sig: `gpg-Besprited-${RELEASE_TAG}-anylinux-x86_64.AppImage.sig`,
+            },
+            {
+                id: 'appimage-aarch64',
+                label: 'AppImage ARM64 (any distro)',
+                file: `besprited-${RELEASE_TAG}-anylinux-aarch64.AppImage`,
+                sig: `gpg-Besprited-${RELEASE_TAG}-anylinux-aarch64.AppImage.sig`,
             },
             {
                 id: 'targz',
@@ -60,26 +66,26 @@ const PACKAGES = {
             {
                 id: 'rpm',
                 label: 'Fedora / openSUSE (.rpm)',
-                file: `besprited-${VERSION}-x86_64.rpm`,
-                sig: `gpg-besprited-${VERSION}-x86_64.rpm.sig`,
+                file: `besprited-${VERSION}-1.x86_64.rpm`,
+                sig: `gpg-besprited-${VERSION}-1.x86_64.rpm.sig`,
             },
             {
                 id: 'deb-debian13',
                 label: 'Debian 13 (.deb)',
-                file: `besprited-${VERSION}-debian13_amd64.deb`,
-                sig: `gpg-besprited-${VERSION}-debian13-amd64.deb.sig`,
+                file: `besprited_${VERSION}_debian13_amd64.deb`,
+                sig: `gpg-besprited_${VERSION}_debian13_amd64.deb.sig`,
             },
             {
                 id: 'deb-ubuntu2404',
                 label: 'Ubuntu 24.04 (.deb)',
-                file: `besprited-${VERSION}-ubuntu24.04_amd64.deb`,
-                sig: `gpg-besprited-${VERSION}-ubuntu24.04-amd64.deb.sig`,
+                file: `besprited_${VERSION}_ubuntu24.04_amd64.deb`,
+                sig: `gpg-besprited_${VERSION}_ubuntu24.04_amd64.deb.sig`,
             },
             {
                 id: 'deb-ubuntu2604',
                 label: 'Ubuntu 26.04 (.deb)',
-                file: `besprited-${VERSION}-ubuntu26.04_amd64.deb`,
-                sig: `gpg-besprited-${VERSION}-ubuntu26.04-amd64.deb.sig`,
+                file: `besprited_${VERSION}_ubuntu26.04_amd64.deb`,
+                sig: `gpg-besprited_${VERSION}_ubuntu26.04_amd64.deb.sig`,
             },
         ],
     },

@@ -6,7 +6,14 @@
     <description>News and new releases of Besprited, a free and open source pixel-art and sprite animation editor.</description>
     <language>en</language>
     <atom:link href="https://besprited.veritaware.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 08 Oct 2026 10:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:23:52 +0000</lastBuildDate>
+    <item>
+      <title>Besprited 1.26.12</title>
+      <link>https://github.com/veritaware/Besprited/releases/tag/v1.26.12</link>
+      <guid isPermaLink="false">besprited-1.26.12</guid>
+      <pubDate>Tue, 01 Dec 2026 00:23:52 +0000</pubDate>
+      <description>Besprited 1.26.12 is out. Download it for Windows, macOS and Linux from https://besprited.veritaware.com/download.html</description>
+    </item>
     <item>
       <title>Versioning change in Besprited</title>
       <link>https://github.com/veritaware/Besprited/milestones</link>

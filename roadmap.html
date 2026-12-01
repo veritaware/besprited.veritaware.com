@@ -17,7 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
 
-    <link rel="icon" href="/img/ase64.png?v=37e6cf8d7c" type="image/png">
+    <link rel="icon" href="/img/ase64.png?v=cabe1878f0" type="image/png">
     <link rel="stylesheet" href="/css/style.css?v=f380433109">
     <link rel="alternate" type="application/rss+xml" title="Besprited news and releases" href="/feed.xml">
 </head>
@@ -26,7 +26,7 @@
     <header class="site-header">
         <div class="wrap">
             <a href="/">
-                <img class="logo" src="/img/branding.png?v=1e8067ff63" alt="Besprited">
+                <img class="logo" src="/img/branding.png?v=837bf53fa4" alt="Besprited">
             </a>
             <nav class="site-nav">
                 <ul>
@@ -55,27 +55,9 @@
         <section id="roadmap">
             <div class="wrap">
                 <h1 class="page-title">Roadmap</h1>
-                <h2 class="section-title">Milestone 1.26.12 — December 2026</h2>
-                <p class="page-intro">
-                    This milestone mostly focuses on bugfixes, code cleanup and refactoring, solving hidden technical debts inherited from LibreSprite/Aseprite and preparing the codebase for bigger upcoming features. The security and refactoring audit is already complete.
-                </p>
+                <h2 class="section-title">Milestone 27.03 — March 2027</h2>
+                <p class="page-intro">The first release under the shorter version numbering brings layer groups, a round of Aseprite-parity improvements and broader file-format support. A few highlights:</p>
                 <div class="feature-grid">
-                    <div class="feature-card">
-                        <h3>Security &amp; refactoring audit</h3>
-                        <p>Static-analysis findings, hardened file loaders and extension installer, undo fixes, leak fixes and a round of command and filter refactors.</p>
-                        <p class="feature-card-ref">
-                            <span class="feature-card-done">Done</span> · <a href="https://github.com/veritaware/Besprited/issues/219">#219</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/120">#120</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/214">#214</a>
-                        </p>
-                    </div>
-                    <div class="feature-card">
-                        <h3>SDL3 migration</h3>
-                        <p>The rendering and windowing backend is being upgraded from SDL2 to SDL3.</p>
-                        <p class="feature-card-ref">
-                            <a href="https://github.com/veritaware/Besprited/issues/73">#73</a>
-                        </p>
-                    </div>
                     <div class="feature-card">
                         <h3>Layer groups</h3>
                         <p>Organise the layer stack by grouping related layers together, delivered in phases: layer tree indexing, undo and API support, crash recovery, timeline tree rows and .ase persistence.</p>
@@ -103,13 +85,10 @@
                             <a href="https://github.com/veritaware/Besprited/issues/189">#189</a>,
                             <a href="https://github.com/veritaware/Besprited/issues/190">#190</a>,
                             <a href="https://github.com/veritaware/Besprited/issues/191">#191</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/192">#192</a>,
                             <a href="https://github.com/veritaware/Besprited/issues/193">#193</a>,
                             <a href="https://github.com/veritaware/Besprited/issues/194">#194</a>,
                             <a href="https://github.com/veritaware/Besprited/issues/195">#195</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/196">#196</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/197">#197</a>,
-                            <a href="https://github.com/veritaware/Besprited/issues/307">#307</a>
+                            <a href="https://github.com/veritaware/Besprited/issues/197">#197</a>
                         </p>
                     </div>
                     <div class="feature-card">
@@ -120,11 +99,6 @@
                             <a href="https://github.com/veritaware/Besprited/issues/300">#300</a>
                         </p>
                     </div>
-                </div>
-
-                <h2 class="section-title">Milestone 1.27.03 — March 2027</h2>
-                <p class="page-intro">A round of Aseprite-parity improvements and broader file-format support. A few highlights:</p>
-                <div class="feature-grid">
                     <div class="feature-card">
                         <h3>More format support</h3>
                         <p>Import layered PSD, Krita, GIMP XCF and Resprite files on a shared foundation, plus APNG and TIFF support.</p>
@@ -190,10 +164,17 @@
                             <a href="https://github.com/veritaware/Besprited/issues/288">#288</a>
                         </p>
                     </div>
+                    <div class="feature-card">
+                        <h3>SDL2 phase-out</h3>
+                        <p>With SDL3 now the default backend, the remaining SDL2 support and the libraries only it relied on will be removed.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/274">#274</a>
+                        </p>
+                    </div>
                 </div>
 
-                <h2 class="section-title">Milestone 1.27.06 — June 2027</h2>
-                <p class="page-intro">The next big feature release. A few highlights from the list:</p>
+                <h2 class="section-title">Milestone 27.06 — June 2027</h2>
+                <p class="page-intro">Another big feature release. A few highlights from the list:</p>
                 <div class="feature-grid">
                     <div class="feature-card">
                         <h3>Text tool</h3>
@@ -254,9 +235,70 @@
                     </div>
                 </div>
 
+                <h2 class="section-title">Milestone 27.09 — September 2027</h2>
+                <p class="page-intro">More drawing tools and workflow refinements. A few highlights:</p>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>Reference layer</h3>
+                        <p>Show a reference image above the canvas, scaled independently of the sprite resolution.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/8">#8</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Outline tool</h3>
+                        <p>Automatically outline all non-transparent pixels of a layer.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/95">#95</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Pattern fill</h3>
+                        <p>Fill areas with patterns using the paint bucket, not just solid colours.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/135">#135</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Isometric grid</h3>
+                        <p>A grid made for drawing isometric art.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/96">#96</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>More brush shapes</h3>
+                        <p>Rounded rectangles and other new shapes to draw with.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/9">#9</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Better palette editing</h3>
+                        <p>Edit palette colours and pick new ones without juggling a separate editor window.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/146">#146</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Layer trimming</h3>
+                        <p>Optionally discard pixels left outside the canvas when moving or cropping.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/147">#147</a>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Saved grid options</h3>
+                        <p>Keep your grid settings in the .ase file.</p>
+                        <p class="feature-card-ref">
+                            <a href="https://github.com/veritaware/Besprited/issues/143">#143</a>
+                        </p>
+                    </div>
+                </div>
+
                 <p class="roadmap-note">
                     The detailed list of open issues for the upcoming Milestones can be found at our
-                    <a href="https://github.com/veritaware/Besprited/issues?q=is%3Aissue%20state%3Aopen%20(milestone%3A1.26.12%20OR%20milestone%3A1.27.03%20OR%20milestone%3A1.27.06)%20label%3A%F0%9F%90%9Efeature">GitHub page</a>.
+                    <a href="https://github.com/veritaware/Besprited/issues?q=is%3Aissue%20state%3Aopen%20(milestone%3A27.03%20OR%20milestone%3A27.06%20OR%20milestone%3A27.09)%20type%3AFeature">GitHub page</a>.
                 </p>
             </div>
         </section>
